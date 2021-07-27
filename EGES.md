@@ -1,4 +1,4 @@
-# Billion-scale Commodity Embedding for E-commerce Recommendation in Alibaba
+# Billion-scale Commodity Embedding for E-commerce Recommendation in Alibaba 
 
 ## 文章介绍
   文章是阿里、香港科技大学联合发在18年KDD会议上，目前谷歌学术引用次数达191次。
@@ -8,5 +8,5 @@
   * 可扩展性
   * 稀疏性
   * 冷启动问题
-  本篇文章就是为了解决这三大问题而提出的。
+  本篇文章就是为了解决这三大问题而提出的。文章首先从用户的行为历史数据中构建了一个基于物品的图，能够得到图的embeddings
 ***
