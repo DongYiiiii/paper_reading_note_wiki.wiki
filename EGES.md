@@ -16,7 +16,7 @@
 ## 3.具体方法
 ### 3.1从用户行为中构建物品图
    ![EGES_2](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_2.png)
-   如图片2a所示，如果物品D和物品A在一个session中出现，那么就用一个有向边连接起来。基于每条边![ ](https://latex.codecogs.com/svg.image?\\e_{ij})都给予一个权重，权重是这两个相连的物品在所有用户相连的物品数中出现的频率。
+   如图片2a所示，如果物品D和物品A在一个session中出现，那么就用一个有向边连接起来。基于每条边![](http://latex.codecogs.com/svg.latex?\\e_{ij})都给予一个权重，权重是这两个相连的物品在所有用户相连的物品数中出现的频率。
 
 
 
