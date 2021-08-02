@@ -24,7 +24,9 @@
 ### 3.2基础图嵌入
     ![EGES_3](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_3.png)
     定义这个带有权重的有向图为G=(V,E),M代表G的权重矩阵，M_ij代表由结点i到结点j的边的权重。首先通过随机游走获得Fig 2(c)的节点序列，接着利用skip-gram算法能够学习到每个节点的embedding，为了扩大所得序列中两个节点共同出现的概率，优化目标如下所示：
-
+    ![EGES_4](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_4.png)
+    ![EGES_5](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_5.png)
+    ![EGES_6](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_6.png)
 
 
 
