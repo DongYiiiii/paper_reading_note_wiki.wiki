@@ -13,6 +13,11 @@
 
 ![EGES_1](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_1.png)  
 
+**文章会反复提到几个词，这里需要注意：**
+   * BGE:是指利用现有的图嵌入方法（Node2vec，DeepWalk，LINE）来学到的每个物品的embedding。
+   * GES:是指利用带有side information的图嵌入来提高嵌入向量的质量，从而能解决冷启动问题。
+   * EGES:在GES上对side information引入权重。
+
 ## 3.具体方法
 ### 3.1从用户行为中构建物品图
    ![EGES_2](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_2.png)
@@ -31,6 +36,10 @@
 ![EGES_5](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_5.png)
 
 ![EGES_6](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_6.png)
+
+### 3.3带有side information的图嵌入
+   side information 指的是物品的种类，商店，价格等等，作者的想法就是那些side information相似的item，他们最终embedding在向量空间中应该考的更近。
+
 
 
 
