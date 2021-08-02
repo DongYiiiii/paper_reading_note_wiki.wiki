@@ -38,8 +38,24 @@
 ![EGES_6](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_6.png)
 
 ### 3.3带有side information的图嵌入
-   side information 指的是物品的种类，商店，价格等等，作者的想法就是那些side information相似的item，他们最终embedding在向量空间中应该考的更近。
+<div align=center>
+<img src="https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_7.png" width="500" height="550" align=center alt="EGES_7"/>
+</div>
 
+   side information 指的是物品的种类，商店，价格等等，作者的想法就是那些side information相似的item，他们最终embedding在向量空间中应该考的更近。
+   使用w表示物品v的向量，(w_v)^0表示物品v的向量，使用（w_v）^s表示物品v的第s种类型side information的embedding，则对物品v来说，就有n+1个向量，每个向量维度为d。
+
+![EGES_8](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_8.png)
+
+   这样将每个side information做了一个平均池化的操作，也可以使得具有相似的side information的item在嵌入向量空间更相近。
+
+### 将权重引入区分不同side information的重要性
+<div align=center>
+<img src="https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_9.png" width="280" height="120" align=center alt="EGES_9"/>
+</div>
+用指数是为了保证每个side information的贡献是大于0的，上面公式就是可以看作每个side information占所有side information比。
+
+## 实验
 
 
 
