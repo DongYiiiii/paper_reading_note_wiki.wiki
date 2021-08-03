@@ -69,6 +69,40 @@
 * GES 和 EGES 都比 BGE 要好很多，也就是side information在这种link prediction问题上是有益于这一任务的，而且在淘宝上的增益效果要明显大于亚马逊，这是因为淘宝的side information种类更多。
 * EGES 在效果上又要比 GES 要好，但是淘宝的增益幅度要低于亚马逊，文章解释这是因为淘宝效果在GES本身已经很高了，所以增益幅度没有亚马逊大。
 
+### 4.3在线A/B Test实验
+<div align=center>
+<img src="https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_12.png" width="510" height="480" align=center alt="EGES_12"/>
+</div>
+其中Base方法代表着基于物品的协同过滤方法。这是在2017年11月取的七天的实验结果。
+* EGES 和 GES 一直都高于 Base 和 BGE 证明了融入side information的有效性。
+* 一个手工调整好的神经网络架构要优于BGE。
+
+### 4.4Case Study
+![EGES_13](https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_13.png)  
+
+可以看到乒乓球球鞋和羽毛球球鞋embedding靠的很近，而喜欢足球的离得较远。
+
+<div align=center>
+<img src="https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_14.png" width="527" height="439" align=center alt="EGES_14"/>
+</div>
+
+看出基于EGES选择出的相似商品很类似
+
+<div align=center>
+<img src="https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_15.png" width="510" height="350" align=center alt="EGES_15"/>
+</div>
+
+可以看出权重部分，除了商品本身embedding重要以外，还有店铺的重要性也很高。
+
+
+## 5.系统和具体操作
+<div align=center>
+<img src="https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_16.png" width="556" height="375" align=center alt="EGES_16"/>
+</div>
+
+
+
+
 
 
 
