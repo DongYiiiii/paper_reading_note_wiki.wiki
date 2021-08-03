@@ -49,13 +49,26 @@
 
    这样将每个side information做了一个平均池化的操作，也可以使得具有相似的side information的item在嵌入向量空间更相近。
 
-### 将权重引入区分不同side information的重要性
+### 3.4将权重引入区分不同side information的重要性
 <div align=center>
 <img src="https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_9.png" width="280" height="120" align=center alt="EGES_9"/>
 </div>
 用指数是为了保证每个side information的贡献是大于0的，上面公式就是可以看作每个side information占所有side information比。
 
-## 实验
+## 4.实验
+### 4.1数据集
+<div align=center>
+<img src="https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_10.png" width="620" height="224" align=center alt="EGES_10"/>
+</div>
+
+### 4.2离线实验
+<div align=center>
+<img src="https://github.com/DongYiiiii/paper_reading_note_wiki/blob/master/picture/EGES_11.png" width="425" height="212" align=center alt="EGES_11"/>
+</div>
+
+* GES 和 EGES 都比 BGE 要好很多，也就是side information在这种link prediction问题上是有益于这一任务的，而且在淘宝上的增益效果要明显大于亚马逊，这是因为淘宝的side information种类更多。
+* EGES 在效果上又要比 GES 要好，但是淘宝的增益幅度要低于亚马逊，文章解释这是因为淘宝效果在GES本身已经很高了，所以增益幅度没有亚马逊大。
+
 
 
 
